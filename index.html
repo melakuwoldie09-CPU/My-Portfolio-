@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Melaku Woldie | Personal Portfolio</title>
+
+    <meta name="description" content="Melaku Woldie's personal portfolio website.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#102a43">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <a href="#home" class="logo">Melaku<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav id="menuPanel">
+            <a href="#home" data-en="Home" data-am="መነሻ">Home</a>
+            <a href="#about" data-en="About" data-am="ስለ እኔ">About</a>
+            <a href="#education" data-en="Education" data-am="ትምህርት">Education</a>
+            <a href="#skills" data-en="Skills" data-am="ክህሎቶች">Skills</a>
+            <a href="#experience" data-en="Experience" data-am="ልምድ">Experience</a>
+            <a href="#projects" data-en="Projects" data-am="ፕሮጀክቶች">Projects</a>
+            <a href="#contact" data-en="Contact" data-am="አግኙኝ">Contact</a>
+
+            <div class="settings">
+                <p data-en="Language Setting" data-am="የቋንቋ ምርጫ">
+                    Language Setting
+                </p>
+
+                <button type="button" id="englishBtn">English</button>
+                <button type="button" id="amharicBtn">አማርኛ</button>
+
+                <p data-en="Theme Setting" data-am="የቀለም ምርጫ">
+                    Theme Setting
+                </p>
+
+                <button type="button" id="lightModeBtn">
+                    💡 Light Mode
+                </button>
+
+                <button type="button" id="darkModeBtn">
+                    🌙 Dark Mode
+                </button>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<section id="home" class="home">
+    <div class="home-content">
+        <div class="home-text">
+            <p data-en="Hello, Welcome to My Portfolio"
+               data-am="ሰላም፣ ወደ የግል ድረ-ገጼ እንኳን በደህና መጡ">
+                Hello, Welcome to My Portfolio
+            </p>
+
+            <h1>Melaku Woldie</h1>
+
+            <h2 data-en="Information Systems Student"
+                data-am="የInformation Systems ተማሪ">
+                Information Systems Student
+            </h2>
+
+            <p data-en="I am interested in web development, programming, database management and learning new technologies."
+               data-am="በWeb Development፣ Programming፣ Database Management እና አዳዲስ ቴክኖሎጂዎች መማር ፍላጎት አለኝ።">
+                I am interested in web development, programming,
+                database management and learning new technologies.
+            </p>
+
+            <a href="#about" class="btn"
+               data-en="More About Me" data-am="ስለ እኔ ተጨማሪ">
+                More About Me
+            </a>
+        </div>
+
+        <div class="home-image">
+            <img src="profile.jpg" alt="Melaku Woldie Profile Photo">
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2 data-en="About Me" data-am="ስለ እኔ">About Me</h2>
+
+    <p data-en="My name is Melaku Woldie. I am an Information Systems student who enjoys learning programming and developing websites. I am interested in technology, database management and solving problems through computer systems."
+       data-am="ስሜ መላኩ ወልዴ ነው። የInformation Systems ተማሪ ስሆን Programming መማር እና Websites መገንባት እወዳለሁ። በTechnology፣ Database Management እና በComputer Systems ችግሮችን መፍታት ፍላጎት አለኝ።">
+        My name is Melaku Woldie. I am an Information Systems student
+        who enjoys learning programming and developing websites.
+        I am interested in technology, database management and
+        solving problems through computer systems.
+    </p>
+</section>
+
+<section id="education" class="section alternate">
+    <h2 data-en="Education" data-am="ትምህርት">Education</h2>
+
+    <div class="card">
+        <h3 data-en="University Education"
+            data-am="የዩኒቨርሲቲ ትምህርት">
+            University Education
+        </h3>
+
+        <p data-en="Field of Study: Information Systems"
+           data-am="የትምህርት ዘርፍ፦ Information Systems">
+            Field of Study: Information Systems
+        </p>
+
+        <p data-en="Currently studying and developing my knowledge and practical skills."
+           data-am="በአሁኑ ጊዜ እየተማርኩ እውቀቴንና ተግባራዊ ክህሎቴን እያሳደግኩ ነው።">
+            Currently studying and developing my knowledge and practical skills.
+        </p>
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <h2 data-en="My Skills" data-am="ክህሎቶቼ">My Skills</h2>
+
+    <div class="cards">
+        <div class="card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML</h3>
+            <p data-en="Learning and practicing web page structure."
+               data-am="የWeb Page መዋቅር መማርና መለማመድ።">
+                Learning and practicing web page structure.
+            </p>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS</h3>
+            <p data-en="Learning website styling and responsive design."
+               data-am="የWebsite ዲዛይንና Responsive Design መማር።">
+                Learning website styling and responsive design.
+            </p>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+            <p data-en="Practicing basic JavaScript programming."
+               data-am="መሰረታዊ JavaScript Programming መለማመድ።">
+                Practicing basic JavaScript programming.
+            </p>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-python"></i>
+            <h3>Python</h3>
+            <p data-en="Learning Python programming concepts."
+               data-am="የPython Programming መሰረታዊ ነገሮችን መማር።">
+                Learning Python programming concepts.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="experience" class="section alternate">
+    <h2 data-en="English Language Experience"
+        data-am="የእንግሊዝኛ ቋንቋ ልምድ">
+        English Language Experience
+    </h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3 data-en="Reading" data-am="ማንበብ">Reading</h3>
+            <p data-en="Developing my English reading skills."
+               data-am="የእንግሊዝኛ ንባብ ክህሎቴን እያሳደግኩ ነው።">
+                Developing my English reading skills.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 data-en="Writing" data-am="መጻፍ">Writing</h3>
+            <p data-en="Developing my English writing skills."
+               data-am="የእንግሊዝኛ የመጻፍ ክህሎቴን እያሳደግኩ ነው።">
+                Developing my English writing skills.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 data-en="Speaking" data-am="መናገር">Speaking</h3>
+            <p data-en="Practicing English communication."
+               data-am="በእንግሊዝኛ መግባባትን እየተለማመድኩ ነው።">
+                Practicing English communication.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2 data-en="My Projects" data-am="ፕሮጀክቶቼ">My Projects</h2>
+
+    <div class="card">
+        <h3 data-en="Personal Portfolio Website"
+            data-am="የግል Portfolio Website">
+            Personal Portfolio Website
+        </h3>
+
+        <p data-en="A personal website built using HTML, CSS and JavaScript to present my profile, skills and projects."
+           data-am="መገለጫዬን፣ ክህሎቶቼን እና ፕሮጀክቶቼን ለማሳየት በHTML፣ CSS እና JavaScript የተሰራ የግል Website።">
+            A personal website built using HTML, CSS and JavaScript
+            to present my profile, skills and projects.
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="section alternate">
+    <h2 data-en="Contact Me" data-am="አግኙኝ">Contact Me</h2>
+
+    <p data-en="You can contact me through the following social platforms."
+       data-am="በሚከተሉት Social Media አድራሻዎች ሊያገኙኝ ይችላሉ።">
+        You can contact me through the following social platforms.
+    </p>
+
+    <div class="social-links">
+        <a href="https://t.me/YOUR_USERNAME" target="_blank"
+           rel="noopener noreferrer" aria-label="Telegram">
+            <i class="fab fa-telegram"></i>
+        </a>
+
+        <a href="https://www.facebook.com/YOUR_USERNAME"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@YOUR_USERNAME"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+
+        <a href="https://wa.me/2519XXXXXXXX"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="mailto:YOUR_EMAIL@gmail.com"
+           aria-label="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+    </div>
+
+    <form id="contactForm">
+        <input type="text" name="from_name"
+               placeholder="Your Name" required>
+
+        <input type="email" name="from_email"
+               placeholder="Your Email" required>
+
+        <input type="text" name="subject"
+               placeholder="Subject" required>
+
+        <textarea name="message"
+                  placeholder="Your Message"
+                  rows="6" required></textarea>
+
+        <button type="submit" id="sendButton"
+                class="btn">
+            Send Message
+        </button>
+
+        <p id="formStatus" aria-live="polite"></p>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>
+        © <span id="year"></span> Melaku Woldie.
+        All Rights Reserved.
+    </p>
+</footer>
+
+</body>
+</html>

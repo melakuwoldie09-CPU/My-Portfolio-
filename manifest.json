@@ -1,0 +1,12 @@
+
+{
+  "name": "Melaku Woldie | Personal Portfolio",
+  "short_name": "My Portfolio",
+  "description": "Melaku Woldie's Personal Portfolio Website",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102a43"
+}
